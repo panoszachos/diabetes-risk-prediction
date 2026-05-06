@@ -1,3 +1,4 @@
+models/random_forest.joblib
 __pycache__/
 .ipynb_checkpoints/
 *.pyc
